@@ -79,6 +79,13 @@ next_chapter: Growing as a software engineer in Japan
   <sub>A few experiments from my GitHub. More projects live in <a href="https://github.com/khantthuaung-kta?tab=repositories">all repositories</a>.</sub>
 </p>
 
+<p align="center">
+  <a href="https://khantthuaung-kta.github.io/nihongo-companion-site/"><img src="https://img.shields.io/badge/Nihongo_Companion-Live_Demo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open Nihongo Companion live demo" /></a>
+  <a href="https://github.com/khantthuaung-kta/nihongo-companion-site"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Nihongo Companion source code" /></a>
+  <br/>
+  <sub>🇯🇵 Japanese learning companion for Burmese speakers · Live on GitHub Pages · Still evolving</sub>
+</p>
+
 ### `> project --activity`
 
 <!-- AUTO-PROJECT-ACTIVITY:START -->
