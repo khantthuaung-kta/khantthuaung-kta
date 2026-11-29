@@ -58,13 +58,6 @@ I also use Docker, Linux, and GitHub Actions for development and automation.
 
 <!-- AUTO-PROJECT-ACTIVITY:END -->
 
-### `> ping khant`
+## Find me
 
-<div align="center">
-  <a href="https://khantthuaung.pages.dev/en"><img src="./assets/neon/portfolio.svg" height="40" alt="Explore my portfolio" /></a>
-  <a href="https://www.linkedin.com/in/khant-thu-aung/"><img src="./assets/neon/linkedin.svg" height="40" alt="Connect on LinkedIn" /></a>
-  <a href="https://github.com/khantthuaung-kta"><img src="./assets/neon/github.svg" height="40" alt="GitHub profile" /></a>
-  <p><em>Keep building. Keep learning. 🚀</em></p>
-</div>
-
-<!-- Maintenance: dynamic cards refresh externally; tech icons are hosted by skillicons.dev; artwork stays in ./assets. Add future work to GitHub repos without editing a static contribution graph. -->
+[English portfolio](https://khantthuaung.pages.dev/en) · [日本語ポートフォリオ](https://khantthuaung.pages.dev/ja) · [LinkedIn](https://www.linkedin.com/in/khant-thu-aung/) · [All repositories](https://github.com/khantthuaung-kta?tab=repositories)
