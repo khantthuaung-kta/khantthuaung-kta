@@ -18,21 +18,19 @@
 
 - Customize HR workflows and support an Odoo 13 → 19 migration, adapting legacy modules for the newer version.
 
-### `> tech --stack`
+## Tools I use
 
-<div align="center">
-  <p><strong>Backend · Data · ERP</strong></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,linux&theme=dark" alt="Python, FastAPI, PostgreSQL, Docker, Linux" />
-    &nbsp;
-    <a href="https://www.odoo.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/odoo/odoo-original.svg" height="48" alt="Odoo" /></a>
-  </p>
-  <p><strong>Web · Mobile · Workflow</strong></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=javascript,typescript,react,tailwind,git,github,githubactions,vscode&theme=dark" alt="JavaScript, TypeScript, React, Tailwind, Git, GitHub, GitHub Actions, VS Code" />
-    <a href="https://expo.dev/"><img src="./assets/neon/expo.svg" height="48" alt="Expo" /></a>
-  </p>
-</div>
+**Core**<br />
+<img src="./assets/neon/odoo.svg" width="125" alt="Odoo" />
+<img src="./assets/neon/python.svg" width="125" alt="Python" />
+<img src="./assets/neon/postgresql.svg" width="125" alt="PostgreSQL" />
+
+**Web and mobile**<br />
+<img src="./assets/neon/react.svg" width="125" alt="React" />
+<img src="./assets/profile-v2/typescript.svg" width="125" alt="TypeScript" />
+<img src="./assets/neon/expo.svg" width="125" alt="Expo" />
+
+I also use Docker, Linux, and GitHub Actions for development and automation.
 
 ### `> git log --oneline`
 
