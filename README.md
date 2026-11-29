@@ -59,7 +59,7 @@ next_chapter: Growing as a software engineer in Japan
 
 <div align="center">
   <a href="https://github.com/khantthuaung-kta">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=khantthuaung-kta&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Live GitHub contribution activity graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=khantthuaung-kta&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Live GitHub contribution activity graph" />
   </a>
   <p>
     <img src="https://streak-stats.demolab.com?user=khantthuaung-kta&theme=github-dark-blue&hide_border=true&background=0D1117" alt="Live GitHub contribution streak statistics" />
