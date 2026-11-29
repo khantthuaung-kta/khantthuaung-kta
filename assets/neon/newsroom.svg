@@ -1,6 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="345" height="71" viewBox="0 0 345 71" role="img">
 <title>The Newsroom</title>
-<defs><linearGradient id="bg" x2="1" y2=".8"><stop stop-color="#0e1427"/><stop offset="1" stop-color="#1d1834"/></linearGradient></defs>
-<rect x=".5" y=".5" width="344" height="70" rx="12" fill="url(#bg)" stroke="#554773"/>
-<rect x="15.00" y="15.00" width="41.00" height="41.00" rx="9.00" fill="#2d2749"/><path d="M4 4h16v16H4zM7 8h10M7 12h4m2 0h4m-10 4h10" transform="translate(24 24)" fill="none" stroke="#81eaff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="68" y="33" fill="#ecedfa" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="start">The Newsroom</text><text x="69" y="51" fill="#81eaff" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="start">N2 NEWS READER DEMO</text><text x="325" y="34" fill="#81eaff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="end">01</text>
+<defs>
+  <linearGradient id="glass" x2="1" y2="1">
+    <stop stop-color="#20546a"/><stop offset=".49" stop-color="#182038"/><stop offset="1" stop-color="#15162a"/>
+  </linearGradient>
+  <linearGradient id="rim" x2=".30" y2="1">
+    <stop stop-color="#81eaff" stop-opacity=".85"/><stop offset=".54" stop-color="#b5b9ff" stop-opacity=".35"/><stop offset="1" stop-color="#7477ba" stop-opacity=".22"/>
+  </linearGradient>
+  <linearGradient id="sheen" x2="0" y2="1">
+    <stop stop-color="#fff" stop-opacity=".23"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop stop-color="#81eaff" stop-opacity=".28"/><stop offset="1" stop-color="#81eaff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tile" x2="1" y2="1">
+    <stop stop-color="#81eaff" stop-opacity=".22"/><stop offset="1" stop-color="#9c8adf" stop-opacity=".10"/>
+  </linearGradient>
+  <clipPath id="face"><rect x="4" y="2" width="337" height="61" rx="12"/></clipPath>
+</defs>
+<rect x="7" y="7" width="331" height="63" rx="13" fill="#080b17" opacity=".18"/>
+<rect x="8" y="9" width="329" height="59" rx="12" fill="#080b17" opacity=".44"/>
+<rect x="5" y="6" width="335" height="59" rx="11" fill="#111226"/>
+<g clip-path="url(#face)">
+  <rect x="4" y="2" width="337" height="61" fill="url(#glass)"/>
+  <ellipse cx="282" cy="6" rx="119" ry="45" fill="url(#glow)"/>
+  <path d="M3 3h339v13Q256 27 182 18T3 29Z" fill="url(#sheen)" opacity=".72"/>
+  <path d="M260 2h36l-56 63h-25Z" fill="#fff" opacity=".047"/>
+</g>
+<rect x="4.5" y="2.5" width="336" height="60" rx="11.5" fill="none" stroke="url(#rim)"/>
+<path d="M17 4H130" stroke="#fff" stroke-opacity=".42" stroke-linecap="round"/>
+<path d="M214 61H327" stroke="#81eaff" stroke-opacity=".22" stroke-linecap="round"/>
+<rect x="15" y="12" width="41" height="41" rx="9" fill="url(#tile)" stroke="#81eaff" stroke-opacity=".34"/><path d="M4 4h16v16H4zM7 8h10M7 12h4m2 0h4m-10 4h10" transform="translate(24 21)" fill="none" stroke="#81eaff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="68" y="30" fill="#ecedfa" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="start">The Newsroom</text><text x="69" y="48" fill="#81eaff" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="start">N2 NEWS READER DEMO</text><text x="325" y="39" fill="#81eaff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="end">01</text>
 </svg>
