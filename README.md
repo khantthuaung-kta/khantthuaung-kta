@@ -1,42 +1,9 @@
 <div align="center">
-  <img src="./assets/neon-dev-city.gif" width="100%" alt="Animated neon developer city — Khant Thu Aung" />
-
-  <h1>Hey, I'm Khant Thu Aung 👋</h1>
-
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&height=48&lines=ERP+%26+Backend+Developer;Python+%E2%80%A2+Odoo+%E2%80%A2+PostgreSQL;Building+practical+tools+and+systems;Learning+new+things%2C+one+commit+at+a+time" alt="Animated introduction: ERP and Backend Developer" />
-  </a>
-
-  <p>Building reliable ERP workflows, APIs, integrations, and developer-friendly tools.</p>
-
-  <p>
-    <a href="https://khantthuaung.pages.dev/en"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/khant-thu-aung/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-    <a href="https://github.com/khantthuaung-kta?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
-  </p>
-</div>
-
----
-
-### `> whoami`
-
-```yaml
-name: Khant Thu Aung
-focus: ERP systems, backend development, API integrations
-building_with: Python, Odoo, PostgreSQL
-exploring: React, React Native, Expo
-next_chapter: Growing as a software engineer in Japan
-```
-
-<div align="center">
-  <h3>⚡ Turning complex ideas into code that works.</h3>
-  <p>
-    <strong>ERP engineering</strong> is my craft. <strong>Python</strong> is my playground.<br/>
-    From business-critical integrations to tiny tools that make life easier — I like building things that matter.
-  </p>
-  <p>
-    <code>🔭 exploring web & mobile</code> &nbsp; <code>🇯🇵 next stop: Japan</code>
-  </p>
+  <img src="./assets/profile-v2/erp-blueprint.svg" width="100%" alt="Systems that keep a business moving: ERP, backend, and integrations" />
+  <h1>Khant Thu Aung</h1>
+  <p><strong>Odoo / Python Developer</strong></p>
+  <p>I build ERP workflows and the APIs that connect them, from sales and inventory to POS and reporting.</p>
+  <p><a href="https://khantthuaung.pages.dev/en">Portfolio (EN)</a> · <a href="https://khantthuaung.pages.dev/ja">日本語ポートフォリオ</a> · <a href="https://www.linkedin.com/in/khant-thu-aung/">LinkedIn</a></p>
 </div>
 
 ### `> tech --stack`

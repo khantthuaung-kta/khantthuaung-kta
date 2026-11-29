@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title desc">
+<title id="title">Systems that keep a business moving</title>
+<desc id="desc">A dark blueprint connects inventory, sales and operations to a central ERP service.</desc>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#0e1529"/><stop offset="1" stop-color="#182441"/></linearGradient>
+ <linearGradient id="rail"><stop stop-color="#9f92ff"/><stop offset="1" stop-color="#58e2cb"/></linearGradient>
+ <pattern id="grid" x="20" y="18" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#35456a" opacity=".5"/></pattern>
+</defs>
+<rect x="1" y="1" width="958" height="214" rx="24" fill="url(#bg)" stroke="#52658f"/>
+<rect x="19" y="17" width="922" height="182" rx="14" fill="url(#grid)"/>
+<path d="M38 57V37h20m844 0h20v20M38 159v20h20m844 0h20v-20" stroke="#6e81ab" fill="none"/>
+<path d="M74 57h56" stroke="url(#rail)" stroke-width="3" stroke-linecap="round"/>
+<g font-family="system-ui, sans-serif">
+ <text x="74" y="94" font-size="26" font-weight="700" fill="#eaf1ff">Systems that keep a</text>
+ <text x="74" y="129" font-size="31" font-weight="750" fill="#eaf1ff">business moving.</text>
+ <text x="75" y="159" font-size="13" letter-spacing="2" fill="#a9bbdf">ERP / BACKEND / INTEGRATIONS</text>
+</g>
+<g fill="none" stroke="url(#rail)" stroke-width="2">
+ <path d="M602 69h47q8 0 8 8v31h37m72 0h31q10 0 10-10V69h42m-83 39h31q10 0 10 10v29h42M653 146h-51m51 0q8 0 8-8v-30"/>
+ <circle cx="695" cy="108" r="4" fill="#a09aff"/><circle cx="766" cy="108" r="4" fill="#58e2cb"/>
+</g>
+<g stroke="#8099c4" fill="#1b2747">
+ <rect x="548" y="49" width="54" height="40" rx="9"/><rect x="548" y="126" width="54" height="40" rx="9"/>
+ <rect x="849" y="49" width="54" height="40" rx="9"/><rect x="849" y="126" width="54" height="40" rx="9"/>
+ <rect x="695" y="74" width="70" height="68" rx="15" stroke="#a89cff" stroke-width="2"/>
+</g>
+<g stroke="#a6eddf" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="m564 65 11-5 11 5v9l-11 5-11-5zm0 0 11 5 11-5m-11 5v9"/>
+ <path d="M565 154v-10m10 10v-15m10 15v-20M563 156h25"/>
+ <path d="M865 61h5l3 12h12l4-9h-18m4 13h1m7 0h1"/>
+ <path d="M869 146h14m-7-7 7 7-7 7"/>
+ <path d="m715 108 7-7m-7 7 7 7m22-7-7-7m7 7-7 7m-5-15-5 16" stroke="#e9e8ff"/>
+</g>
+</svg>
