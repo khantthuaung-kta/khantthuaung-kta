@@ -32,18 +32,6 @@
 
 I also use Docker, Linux, and GitHub Actions for development and automation.
 
-### `> git log --oneline`
-
-<div align="center">
-  <a href="https://github.com/khantthuaung-kta">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=khantthuaung-kta&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Live GitHub contribution activity graph" />
-  </a>
-  <p>
-    <img src="https://streak-stats.demolab.com?user=khantthuaung-kta&theme=github-dark-blue&hide_border=true&background=0D1117" alt="Live GitHub contribution streak statistics" />
-  </p>
-  <sub>These charts load live GitHub activity rather than a manually exported image. Private activity may not appear.</sub>
-</div>
-
 ## Selected public projects
 
 | Project | What it does |
@@ -53,7 +41,9 @@ I also use Docker, Linux, and GitHub Actions for development and automation.
 | **N2 News Reader Demo** · [Source](https://github.com/khantthuaung-kta/n2-news-reader-demo) | Mobile-first Burmese editorial reader with search and a date archive. Uses fictional sample editions. |
 | **Movie Highlight Extractor** · [Source](https://github.com/khantthuaung-kta/movie-highlight-extractor) | Local Python and FFmpeg CLI that ranks potential highlights with scene, motion, and audio signals. |
 
-### `> project --activity`
+## Project activity
+
+[See my GitHub contribution history](https://github.com/khantthuaung-kta#js-contribution-activity). The table below tracks the last repository push for three public projects.
 
 <!-- AUTO-PROJECT-ACTIVITY:START -->
 <div align="center">
