@@ -1,6 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="125" height="41" viewBox="0 0 125 41" role="img">
-<title>GitHub</title>
-<defs><linearGradient id="bg" x2="1" y2=".8"><stop stop-color="#0e1427"/><stop offset="1" stop-color="#1d1834"/></linearGradient></defs>
-<rect x=".5" y=".5" width="124" height="40" rx="12" fill="url(#bg)" stroke="#554773"/>
-<rect x="8.00" y="7.00" width="27.00" height="27.00" rx="7.00" fill="#2b2549"/><path d="M4 4h16v16H4zM8 8l-3 4 3 4m8-8l3 4-3 4m-3-8l-2 8" transform="translate(12 11) scale(.8)" fill="none" stroke="#d5b4ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/><text x="43" y="26" fill="#ecedfa" font-family="system-ui, sans-serif" font-size="14" font-weight="650" text-anchor="start">GitHub</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="41" viewBox="0 0 95 41" role="img" aria-labelledby="title">
+<title id="title">GitHub</title>
+<defs>
+  <linearGradient id="water" x2=".56" y2="1">
+    <stop stop-color="#4663bc" stop-opacity=".96"/><stop offset=".56" stop-color="#09244b"/><stop offset="1" stop-color="#105274" stop-opacity=".96"/>
+  </linearGradient>
+  <linearGradient id="rim" x2=".15" y2="1">
+    <stop stop-color="#e4faff" stop-opacity=".96"/><stop offset=".52" stop-color="#b3c3ff" stop-opacity=".34"/><stop offset="1" stop-color="#b3c3ff" stop-opacity=".82"/>
+  </linearGradient>
+  <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#effaff" stop-opacity=".30"/><stop offset="1" stop-color="#effaff" stop-opacity="0"/></linearGradient>
+  <filter id="frost" x="-.5" y="-.7" width="2" height="2.4" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5.2"/></filter>
+  <clipPath id="pill"><rect x="3" y="2" width="89" height="34" rx="17"/></clipPath>
+</defs>
+<rect x="5" y="6" width="85" height="34" rx="17" fill="#030b20" opacity=".38"/>
+<rect x="4" y="5" width="87" height="33" rx="16.5" fill="#09263d" opacity=".72"/>
+<g clip-path="url(#pill)">
+  <path d="M3 2h89v34H3Z" fill="url(#water)"/>
+  <g filter="url(#frost)">
+    <ellipse cx="21.85" cy="2" rx="23.75" ry="8" fill="#d2f4ff" opacity=".62"/>
+    <ellipse cx="88.35000000000001" cy="34" rx="23.75" ry="10" fill="#b3c3ff" opacity=".53"/>
+    <ellipse cx="57" cy="23" rx="25.650000000000002" ry="10" fill="#062247" opacity=".74"/>
+  </g>
+  <path d="M3 2h89v10Q52.25000000000001 22 3 12Z" fill="url(#reflection)"/>
+</g>
+<rect x="3.5" y="2.5" width="88" height="33" rx="16.5" fill="none" stroke="url(#rim)"/>
+<path d="M16 4.5h22" stroke="#f1fcff" stroke-opacity=".65" stroke-linecap="round"/>
+<path d="M58 33.5h20" stroke="#b3c3ff" stroke-opacity=".58" stroke-linecap="round"/>
+<g transform="translate(1 -2)"><path d="M4 4h16v16H4zM8 8l-3 4 3 4m8-8l3 4-3 4m-3-8l-2 8" transform="translate(12 11) scale(.8)" fill="none" stroke="#e4ebff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="38" y="23.5" fill="#f5fbff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">GitHub</text>
 </svg>

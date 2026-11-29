@@ -10,9 +10,9 @@
   <p>Building reliable ERP workflows, APIs, integrations, and developer-friendly tools.</p>
 
   <p>
-    <a href="https://khantthuaung.pages.dev/en"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/khant-thu-aung/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-    <a href="https://github.com/khantthuaung-kta?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+    <a href="https://khantthuaung.pages.dev/en"><img src="./assets/neon/portfolio.svg" height="40" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/khant-thu-aung/"><img src="./assets/neon/linkedin.svg" height="40" alt="LinkedIn" /></a>
+    <a href="https://github.com/khantthuaung-kta?tab=repositories"><img src="./assets/neon/repositories.svg" height="40" alt="GitHub repositories" /></a>
   </p>
 </div>
 

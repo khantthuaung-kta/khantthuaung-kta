@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="41" viewBox="0 0 126 41" role="img" aria-labelledby="title">
+<title id="title">Repositories</title>
+<defs>
+  <linearGradient id="water" x2=".56" y2="1">
+    <stop stop-color="#3b72c4" stop-opacity=".96"/><stop offset=".56" stop-color="#09244b"/><stop offset="1" stop-color="#105274" stop-opacity=".96"/>
+  </linearGradient>
+  <linearGradient id="rim" x2=".15" y2="1">
+    <stop stop-color="#e4faff" stop-opacity=".96"/><stop offset=".52" stop-color="#aed5ff" stop-opacity=".34"/><stop offset="1" stop-color="#aed5ff" stop-opacity=".82"/>
+  </linearGradient>
+  <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#effaff" stop-opacity=".30"/><stop offset="1" stop-color="#effaff" stop-opacity="0"/></linearGradient>
+  <filter id="frost" x="-.5" y="-.7" width="2" height="2.4" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5.2"/></filter>
+  <clipPath id="pill"><rect x="3" y="2" width="120" height="34" rx="17"/></clipPath>
+</defs>
+<rect x="5" y="6" width="116" height="34" rx="17" fill="#030b20" opacity=".38"/>
+<rect x="4" y="5" width="118" height="33" rx="16.5" fill="#09263d" opacity=".72"/>
+<g clip-path="url(#pill)">
+  <path d="M3 2h120v34H3Z" fill="url(#water)"/>
+  <g filter="url(#frost)">
+    <ellipse cx="28.98" cy="2" rx="31.5" ry="8" fill="#d2f4ff" opacity=".62"/>
+    <ellipse cx="117.18" cy="34" rx="31.5" ry="10" fill="#aed5ff" opacity=".53"/>
+    <ellipse cx="75.6" cy="23" rx="34.02" ry="10" fill="#062247" opacity=".74"/>
+  </g>
+  <path d="M3 2h120v10Q69.30000000000001 22 3 12Z" fill="url(#reflection)"/>
+</g>
+<rect x="3.5" y="2.5" width="119" height="33" rx="16.5" fill="none" stroke="url(#rim)"/>
+<path d="M16 4.5h22" stroke="#f1fcff" stroke-opacity=".65" stroke-linecap="round"/>
+<path d="M89 33.5h20" stroke="#aed5ff" stroke-opacity=".58" stroke-linecap="round"/>
+<g transform="translate(1 -2)"><path d="M13 15h5l2 2h8v10H13zM13 20h15" fill="none" stroke="#e4ebff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="38" y="23.5" fill="#f5fbff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Repositories</text>
+</svg>
