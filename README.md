@@ -44,24 +44,14 @@ I also use Docker, Linux, and GitHub Actions for development and automation.
   <sub>These charts load live GitHub activity rather than a manually exported image. Private activity may not appear.</sub>
 </div>
 
-### `> ls ~/side-quests`
+## Selected public projects
 
-<div align="center">
-  <a href="https://github.com/khantthuaung-kta/n2-news-reader-demo"><img src="./assets/neon/newsroom.svg" width="31%" alt="N2 News Reader Demo" /></a>
-  <a href="https://github.com/khantthuaung-kta/techpulse-ai"><img src="./assets/neon/signal.svg" width="31%" alt="TechPulse AI" /></a>
-  <a href="https://github.com/khantthuaung-kta/movie-highlight-extractor"><img src="./assets/neon/screening.svg" width="31%" alt="Movie Highlight Extractor" /></a>
-</div>
-
-<p align="center">
-  <sub>A few experiments from my GitHub. More projects live in <a href="https://github.com/khantthuaung-kta?tab=repositories">all repositories</a>.</sub>
-</p>
-
-<p align="center">
-  <a href="https://khantthuaung-kta.github.io/nihongo-companion-site/"><img src="https://img.shields.io/badge/Nihongo_Companion-Live_Demo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open Nihongo Companion live demo" /></a>
-  <a href="https://github.com/khantthuaung-kta/nihongo-companion-site"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Nihongo Companion source code" /></a>
-  <br/>
-  <sub>🇯🇵 Japanese learning companion for Burmese speakers · Live on GitHub Pages · Still evolving</sub>
-</p>
+| Project | What it does |
+| --- | --- |
+| **Nihongo Companion** · [Live demo](https://khantthuaung-kta.github.io/nihongo-companion-site/) · [Source](https://github.com/khantthuaung-kta/nihongo-companion-site) | Japanese lookup, short translations, and browser-local flashcards for Burmese-speaking learners. |
+| **TechPulse AI** · [Source](https://github.com/khantthuaung-kta/techpulse-ai) | Python pipeline that ranks developer news and can deliver a Burmese digest to Telegram. |
+| **N2 News Reader Demo** · [Source](https://github.com/khantthuaung-kta/n2-news-reader-demo) | Mobile-first Burmese editorial reader with search and a date archive. Uses fictional sample editions. |
+| **Movie Highlight Extractor** · [Source](https://github.com/khantthuaung-kta/movie-highlight-extractor) | Local Python and FFmpeg CLI that ranks potential highlights with scene, motion, and audio signals. |
 
 ### `> project --activity`
 
