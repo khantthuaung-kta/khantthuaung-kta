@@ -6,6 +6,18 @@
   <p><a href="https://khantthuaung.pages.dev/en">Portfolio (EN)</a> · <a href="https://khantthuaung.pages.dev/ja">日本語ポートフォリオ</a> · <a href="https://www.linkedin.com/in/khant-thu-aung/">LinkedIn</a></p>
 </div>
 
+## Production ERP work
+
+**Asia Matrix · Odoo customization and integrations**
+
+- Built multi-unit-of-measure and POS customizations across sales, purchasing, and inventory workflows.
+- Integrated a third-party POS and built backend APIs for a delivery app.
+- Debugged costing and access issues and delivered PDF and Excel reports.
+
+**Digi Power · HR and ERP migration**
+
+- Customize HR workflows and support an Odoo 13 → 19 migration, adapting legacy modules for the newer version.
+
 ### `> tech --stack`
 
 <div align="center">
