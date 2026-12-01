@@ -21,7 +21,7 @@
 ### Who I Am
 
 <div align="center">
-  <img src="./assets/neon/developer-voyage.svg" width="620" alt="Developer Voyage: Khant Thu Aung, ERP and Backend Developer. Odoo ERP and POS, APIs and practical tools, and a next chapter in Japan." />
+  <img src="./assets/neon/erp-blueprint.svg" width="620" alt="ERP Blueprint: Khant Thu Aung, ERP and Backend Developer. I connect sales, inventory, and point of sale with Odoo. Python, Odoo, PostgreSQL." />
 </div>
 
 ### `> tech --stack`
