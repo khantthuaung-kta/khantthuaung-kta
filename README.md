@@ -10,18 +10,33 @@
   <p>Building reliable ERP workflows, APIs, integrations, and developer-friendly tools.</p>
 
   <p>
-    <a href="https://khantthuaung.pages.dev/en"><img src="./assets/neon/portfolio.svg" height="40" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/khant-thu-aung/"><img src="./assets/neon/linkedin.svg" height="40" alt="LinkedIn" /></a>
-    <a href="https://github.com/khantthuaung-kta?tab=repositories"><img src="./assets/neon/repositories.svg" height="40" alt="GitHub repositories" /></a>
+    <a href="https://khantthuaung.pages.dev/en"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/khant-thu-aung/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+    <a href="https://github.com/khantthuaung-kta?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
   </p>
 </div>
 
 ---
 
-### Who I Am
+### `> whoami`
+
+```yaml
+name: Khant Thu Aung
+focus: ERP systems, backend development, API integrations
+building_with: Python, Odoo, PostgreSQL
+exploring: React, React Native, Expo
+next_chapter: Growing as a software engineer in Japan
+```
 
 <div align="center">
-  <img src="./assets/neon/erp-blueprint.svg" width="620" alt="ERP Blueprint: Khant Thu Aung, ERP and Backend Developer. I connect sales, inventory, and point of sale with Odoo. Python, Odoo, PostgreSQL." />
+  <h3>Turning complex ideas into code that works.</h3>
+  <p>
+    <strong>ERP engineering</strong> is my craft. <strong>Python</strong> is my playground.<br/>
+    From business-critical integrations to tiny tools that make life easier — I like building things that matter.
+  </p>
+  <p>
+    <code>🔭 exploring web & mobile</code> &nbsp; <code>🇯🇵 next stop: Japan</code>
+  </p>
 </div>
 
 ### `> tech --stack`
@@ -65,8 +80,8 @@
 </p>
 
 <p align="center">
-  <a href="https://khantthuaung-kta.github.io/nihongo-companion-site/"><img src="./assets/neon/nihongo-demo.svg" height="40" alt="Open Nihongo Companion live demo" /></a>
-  <a href="https://github.com/khantthuaung-kta/nihongo-companion-site"><img src="./assets/neon/nihongo-source.svg" height="40" alt="Nihongo Companion source code" /></a>
+  <a href="https://khantthuaung-kta.github.io/nihongo-companion-site/"><img src="https://img.shields.io/badge/Nihongo_Companion-Live_Demo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open Nihongo Companion live demo" /></a>
+  <a href="https://github.com/khantthuaung-kta/nihongo-companion-site"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Nihongo Companion source code" /></a>
   <br/>
   <sub>🇯🇵 Japanese learning companion for Burmese speakers · Live on GitHub Pages · Still evolving</sub>
 </p>

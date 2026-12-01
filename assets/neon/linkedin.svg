@@ -1,27 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="101" height="41" viewBox="0 0 101 41" role="img" aria-labelledby="title">
-<title id="title">LinkedIn</title>
-<defs>
-  <clipPath id="lens"><rect x="3" y="2" width="95" height="34" rx="17"/></clipPath>
-  <linearGradient id="body" x2="22%" y2="100%"><stop stop-color="#354f71" stop-opacity=".95"/><stop offset=".31" stop-color="#192a45" stop-opacity=".95"/><stop offset=".67" stop-color="#101626" stop-opacity=".97"/><stop offset="1" stop-color="#344262" stop-opacity=".93"/></linearGradient>
-  <linearGradient id="spectrum" x2="100%" y2="30%"><stop stop-color="#82cfff"/><stop offset=".32" stop-color="#98d7ff"/><stop offset=".59" stop-color="#a688ff" stop-opacity=".28"/><stop offset=".79" stop-color="#b191ff"/><stop offset="1" stop-color="#82cfff"/></linearGradient>
-  <linearGradient id="edge" x1="5%" x2="90%" y2="100%"><stop stop-color="#fff"/><stop offset=".20" stop-color="#82cfff"/><stop offset=".50" stop-color="#adc9ff" stop-opacity=".43"/><stop offset=".75" stop-color="#b4a7ff" stop-opacity=".66"/><stop offset="1" stop-color="#e9fcff"/></linearGradient>
-  <linearGradient id="gleam"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff"/><stop offset=".64" stop-color="#e5faff" stop-opacity=".64"/><stop offset="1" stop-color="#e5faff" stop-opacity="0"/></linearGradient>
-  <linearGradient id="tile" x2="87%" y2="100%"><stop stop-color="#82cfff" stop-opacity=".35"/><stop offset=".57" stop-color="#6085af" stop-opacity=".15"/><stop offset="1" stop-color="#080c19" stop-opacity=".55"/></linearGradient>
-  <filter id="blur" x="-25%" y="-130%" width="150%" height="360%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.2"/></filter>
-  <filter id="shadow" x="-24%" y="-50%" width="148%" height="200%"><feGaussianBlur stdDeviation="1.8"/></filter>
-</defs>
-<rect x="3.9" y="2.9" width="93.2" height="32.2" rx="16.1" transform="translate(0 4.5)" fill="#070b1f" opacity=".59" filter="url(#shadow)"/>
-<rect x="4" y="3" width="93" height="32" rx="16" transform="translate(0 3.7)" fill="#182037" stroke="#82cfff" stroke-opacity=".37"/>
-<g clip-path="url(#lens)">
-  <rect x="3" y="2" width="95" height="34" rx="17" fill="url(#body)"/>
-  <path d="M -8 30.6 C 15.15 40, 18.18 -8, 48.48 9.02 S 84.84 39.36, 106 10.25" fill="none" stroke="url(#spectrum)" stroke-width="8.5" opacity=".56" filter="url(#blur)"/>
-  <path d="M -8 30.6 C 15.15 40, 18.18 -8, 48.48 9.02 S 84.84 39.36, 106 10.25" transform="translate(0 2.1)" fill="none" stroke="url(#spectrum)" stroke-width="1.3" opacity=".17"/>
-  <path d="M0 0H101V9.02Q71.71 19.68 45.45 10.25T0 17.22Z" fill="#e8f5ff" opacity=".075"/>
-  <rect x="5.4" y="4.4" width="90.2" height="29.2" rx="14.6" fill="none" stroke="url(#spectrum)" stroke-opacity=".35" stroke-width=".85"/>
-</g>
-<rect x="3.65" y="2.65" width="93.7" height="32.7" rx="16.35" fill="none" stroke="url(#edge)" stroke-width="1.3"/>
-<path d="M9.8 7.95 Q14.05 2.65 23 2.65H61.61" fill="none" stroke="url(#gleam)" stroke-width="1.35" stroke-linecap="round"/>
-<path d="M38.38 35.35H81q8.16 0 13.26 -7.48" fill="none" stroke="url(#gleam)" stroke-width="1.25" stroke-linecap="round"/>
-<g transform="translate(1 -2)"><path d="M3 7h18v14H3zM8 7V4h8v3M3 12h18m-10 0v3h2v-3" transform="translate(12 11) scale(.8)" fill="none" stroke="#e0f5ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="38" y="23.5" fill="#f5fbff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">LinkedIn</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="41" viewBox="0 0 125 41" role="img">
+<title>LinkedIn</title>
+<defs><linearGradient id="bg" x2="1" y2=".8"><stop stop-color="#0e1427"/><stop offset="1" stop-color="#1d1834"/></linearGradient></defs>
+<rect x=".5" y=".5" width="124" height="40" rx="12" fill="url(#bg)" stroke="#554773"/>
+<rect x="8.00" y="7.00" width="27.00" height="27.00" rx="7.00" fill="#2b2549"/><path d="M3 7h18v14H3zM8 7V4h8v3M3 12h18m-10 0v3h2v-3" transform="translate(12 11) scale(.8)" fill="none" stroke="#7aceff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/><text x="43" y="26" fill="#ecedfa" font-family="system-ui, sans-serif" font-size="14" font-weight="650" text-anchor="start">LinkedIn</text>
 </svg>
