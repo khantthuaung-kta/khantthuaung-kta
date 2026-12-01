@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="41" viewBox="0 0 132 41" role="img" aria-labelledby="title">
+<title id="title">Nihongo Companion · Source Code</title>
+<defs>
+  <clipPath id="lens"><rect x="3" y="2" width="126" height="34" rx="17"/></clipPath>
+  <linearGradient id="body" x2="22%" y2="100%"><stop stop-color="#354f71" stop-opacity=".95"/><stop offset=".31" stop-color="#192a45" stop-opacity=".95"/><stop offset=".67" stop-color="#101626" stop-opacity=".97"/><stop offset="1" stop-color="#344262" stop-opacity=".93"/></linearGradient>
+  <linearGradient id="spectrum" x2="100%" y2="30%"><stop stop-color="#adb9ff"/><stop offset=".32" stop-color="#98d7ff"/><stop offset=".59" stop-color="#a688ff" stop-opacity=".28"/><stop offset=".79" stop-color="#b191ff"/><stop offset="1" stop-color="#adb9ff"/></linearGradient>
+  <linearGradient id="edge" x1="5%" x2="90%" y2="100%"><stop stop-color="#fff"/><stop offset=".20" stop-color="#adb9ff"/><stop offset=".50" stop-color="#adc9ff" stop-opacity=".43"/><stop offset=".75" stop-color="#b4a7ff" stop-opacity=".66"/><stop offset="1" stop-color="#e9fcff"/></linearGradient>
+  <linearGradient id="gleam"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff"/><stop offset=".64" stop-color="#e5faff" stop-opacity=".64"/><stop offset="1" stop-color="#e5faff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="tile" x2="87%" y2="100%"><stop stop-color="#adb9ff" stop-opacity=".35"/><stop offset=".57" stop-color="#6085af" stop-opacity=".15"/><stop offset="1" stop-color="#080c19" stop-opacity=".55"/></linearGradient>
+  <filter id="blur" x="-25%" y="-130%" width="150%" height="360%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.2"/></filter>
+  <filter id="shadow" x="-24%" y="-50%" width="148%" height="200%"><feGaussianBlur stdDeviation="1.8"/></filter>
+</defs>
+<rect x="3.9" y="2.9" width="124.2" height="32.2" rx="16.1" transform="translate(0 4.5)" fill="#070b1f" opacity=".59" filter="url(#shadow)"/>
+<rect x="4" y="3" width="124" height="32" rx="16" transform="translate(0 3.7)" fill="#182037" stroke="#adb9ff" stroke-opacity=".37"/>
+<g clip-path="url(#lens)">
+  <rect x="3" y="2" width="126" height="34" rx="17" fill="url(#body)"/>
+  <path d="M -8 30.6 C 19.8 40, 23.76 -8, 63.36 9.02 S 110.88 39.36, 137 10.25" fill="none" stroke="url(#spectrum)" stroke-width="8.5" opacity=".56" filter="url(#blur)"/>
+  <path d="M -8 30.6 C 19.8 40, 23.76 -8, 63.36 9.02 S 110.88 39.36, 137 10.25" transform="translate(0 2.1)" fill="none" stroke="url(#spectrum)" stroke-width="1.3" opacity=".17"/>
+  <path d="M0 0H132V9.02Q93.72 19.68 59.4 10.25T0 17.22Z" fill="#e8f5ff" opacity=".075"/>
+  <rect x="5.4" y="4.4" width="121.2" height="29.2" rx="14.6" fill="none" stroke="url(#spectrum)" stroke-opacity=".35" stroke-width=".85"/>
+</g>
+<rect x="3.65" y="2.65" width="124.7" height="32.7" rx="16.35" fill="none" stroke="url(#edge)" stroke-width="1.3"/>
+<path d="M9.8 7.95 Q14.05 2.65 23 2.65H80.52" fill="none" stroke="url(#gleam)" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M50.16 35.35H112q8.16 0 13.26 -7.48" fill="none" stroke="url(#gleam)" stroke-width="1.25" stroke-linecap="round"/>
+<path d="m20 14-5 5 5 5m6-10 5 5-5 5m-2-11-2 12" fill="none" stroke="#adb9ff" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/><text x="38" y="23.5" fill="#f5fbff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Source Code</text>
+</svg>
