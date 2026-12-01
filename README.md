@@ -18,10 +18,10 @@
 
 ---
 
-### `> whoami`
+### Who I Am
 
 <div align="center">
-  <img src="./assets/neon/whoami-terminal.svg" width="640" alt="Terminal: whoami. Khant Thu Aung, ERP and Backend Developer. I build ERP systems that keep sales, inventory, and POS in sync. Python, Odoo, PostgreSQL." />
+  <img src="./assets/neon/developer-voyage.svg" width="620" alt="Developer Voyage: Khant Thu Aung, ERP and Backend Developer. Odoo ERP and POS, APIs and practical tools, and a next chapter in Japan." />
 </div>
 
 ### `> tech --stack`

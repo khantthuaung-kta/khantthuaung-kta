@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="336" viewBox="0 0 620 336" role="img" aria-labelledby="title desc">
+<title id="title">Developer Voyage</title><desc id="desc">Khant Thu Aung’s journey: building Odoo ERP, making practical developer tools, and preparing for a software career in Japan.</desc>
+<defs>
+  <linearGradient id="sea" x2="64%" y2="100%"><stop stop-color="#172f46"/><stop offset=".6" stop-color="#0d253e"/><stop offset="1" stop-color="#122840"/></linearGradient>
+  <linearGradient id="rim" x2="86%" y2="100%"><stop stop-color="#acdff1"/><stop offset=".46" stop-color="#3b6987"/><stop offset="1" stop-color="#7299be"/></linearGradient>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M0 23V0H23" fill="none" stroke="#88b8df" stroke-opacity=".10"/></pattern>
+  <clipPath id="map"><rect x="5" y="4" width="610" height="324" rx="22"/></clipPath>
+</defs>
+<rect x="7" y="9" width="606" height="323" rx="22" fill="#080f1b" opacity=".46"/>
+<g clip-path="url(#map)">
+  <rect x="5" y="4" width="610" height="324" fill="url(#sea)"/>
+  <rect x="5" y="4" width="610" height="324" fill="url(#grid)"/>
+  <g fill="none" stroke="#75b6d7" stroke-opacity=".15" stroke-width="1.35">
+    <path d="M14 145q30-27 64-20m-60 29q17-15 34-17m125 73q29-9 54-2m-42 8q13-5 28-3m132-89q20-10 48-6m-34 10q14-6 26-5m141 111q28-6 59 8"/>
+    <path d="M-30 285Q84 263 150 285T335 297T645 284M-20 299Q65 287 153 302T362 312T650 302"/>
+  </g>
+  <path d="M106 198C171 203 236 126 310 158S446 212 514 167" fill="none" stroke="#40acd9" stroke-opacity=".16" stroke-width="11" stroke-linecap="round"/>
+  <path d="M106 198C171 203 236 126 310 158S446 212 514 167" fill="none" stroke="#9fdbf7" stroke-width="2.8" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <g transform="translate(414 156) rotate(10)" stroke="#b9e4fc" stroke-width="1.6" stroke-linejoin="round"><path d="M-16 4h34l-7 9h-20Z" fill="#18324a"/><path d="M-2 1v-24l-13 24Z" fill="#bbdcf0"/><path d="M3 1v-18l11 18Z" fill="#6695b7"/></g>
+  <g transform="translate(106 197)"><path d="M-53 14Q-44 12-40 4Q-29-17-10-23Q15-35 35-17Q40-10 43-3Q49 3 54 9Q48 18 30 20Q5 26-19 22Q-43 24-53 14Z" fill="#143b54" stroke="#8af2db" stroke-opacity=".42" stroke-width="1.7"/><ellipse cy="24" rx="60" ry="9" fill="none" stroke="#8af2db" stroke-opacity=".23"/><circle cy="-9" r="24" fill="#10263b" stroke="#8af2db" stroke-width="2"/><g transform="translate(-12 -21)" fill="none" stroke="#8af2db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 8l9-5 9 5-9 5zM3 8v9l9 5 9-5V8M12 13v9"/></g></g>
+  <g transform="translate(310 158)"><path d="M-53 14Q-44 12-40 4Q-29-17-10-23Q15-35 35-17Q40-10 43-3Q49 3 54 9Q48 18 30 20Q5 26-19 22Q-43 24-53 14Z" fill="#143b54" stroke="#a9dbff" stroke-opacity=".42" stroke-width="1.7"/><ellipse cy="24" rx="60" ry="9" fill="none" stroke="#a9dbff" stroke-opacity=".23"/><circle cy="-9" r="24" fill="#10263b" stroke="#a9dbff" stroke-width="2"/><g transform="translate(-12 -21)" fill="none" stroke="#a9dbff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 6 3 12l6 6m6-12 6 6-6 6m-1-15-4 18"/></g></g>
+  <g transform="translate(514 167)"><path d="M-53 14Q-44 12-40 4Q-29-17-10-23Q15-35 35-17Q40-10 43-3Q49 3 54 9Q48 18 30 20Q5 26-19 22Q-43 24-53 14Z" fill="#143b54" stroke="#ffb9ba" stroke-opacity=".42" stroke-width="1.7"/><ellipse cy="24" rx="60" ry="9" fill="none" stroke="#ffb9ba" stroke-opacity=".23"/><circle cy="-9" r="24" fill="#10263b" stroke="#ffb9ba" stroke-width="2"/><g transform="translate(-12 -21)" fill="none" stroke="#ffb9ba" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 4v17m0-16h14v10H5"/></g></g>
+  <circle cx="12" cy="10" r="2.5" fill="#ffb9ba" transform="translate(502 146)"/>
+</g>
+<rect x="5.75" y="4.75" width="608.5" height="322.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<path d="M27 6H304" stroke="#d6f3ff" stroke-opacity=".56" stroke-linecap="round"/>
+<g font-family="system-ui, 'DejaVu Sans', sans-serif">
+  <text x="30" y="54" fill="#f0faff" font-size="38" font-weight="750">Developer Voyage</text>
+  <text x="31" y="85" fill="#bad6ec" font-size="21">Khant Thu Aung · ERP &amp; Backend Developer</text>
+  <g text-anchor="middle" font-weight="700" font-size="21">
+    <text x="106" y="257" fill="#b8f8e8">ERP Engineering</text>
+    <text x="310" y="257" fill="#c2e7ff">Tools I Build</text>
+    <text x="514" y="257" fill="#ffd2d2">Next: Japan</text>
+  </g>
+  <g text-anchor="middle" fill="#d0e3f2" font-size="21">
+    <text x="106" y="287">Odoo &amp; POS</text>
+    <text x="310" y="287">APIs &amp; tools</text>
+    <text x="514" y="287">Language &amp; tech</text>
+  </g>
+</g>
+<g transform="translate(564 60)" fill="none" stroke="#c2def2" stroke-opacity=".55"><circle r="23"/><path d="M0-30V30M-30 0H30"/><path d="M0-18l5 18-5 18-5-18Z" fill="#b8d7f1" fill-opacity=".41"/><circle r="2" fill="#e0f4ff"/></g>
+</svg>
