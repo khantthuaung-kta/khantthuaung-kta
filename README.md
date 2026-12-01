@@ -20,23 +20,8 @@
 
 ### `> whoami`
 
-```yaml
-name: Khant Thu Aung
-focus: ERP systems, backend development, API integrations
-building_with: Python, Odoo, PostgreSQL
-exploring: React, React Native, Expo
-next_chapter: Growing as a software engineer in Japan
-```
-
 <div align="center">
-  <h3>Turning complex ideas into code that works.</h3>
-  <p>
-    <strong>ERP engineering</strong> is my craft. <strong>Python</strong> is my playground.<br/>
-    From business-critical integrations to tiny tools that make life easier — I like building things that matter.
-  </p>
-  <p>
-    <code>🔭 exploring web & mobile</code> &nbsp; <code>🇯🇵 next stop: Japan</code>
-  </p>
+  <img src="./assets/neon/whoami-terminal.svg" width="640" alt="Terminal: whoami. Khant Thu Aung, ERP and Backend Developer. I build ERP systems that keep sales, inventory, and POS in sync. Python, Odoo, PostgreSQL." />
 </div>
 
 ### `> tech --stack`
