@@ -95,8 +95,8 @@ next_chapter: Growing as a software engineer in Japan
 
 | Project | Focus | Last push (UTC) |
 | --- | --- | --- |
-| [`techpulse-ai`](https://github.com/khantthuaung-kta/techpulse-ai) | Tech news automation | 2026-12-08 |
-| [`nihongo-companion-site`](https://github.com/khantthuaung-kta/nihongo-companion-site) | Japanese learning platform | 2026-12-03 |
+| [`techpulse-ai`](https://github.com/khantthuaung-kta/techpulse-ai) | Tech news automation | 2026-12-09 |
+| [`nihongo-companion-site`](https://github.com/khantthuaung-kta/nihongo-companion-site) | Japanese learning platform | 2026-12-09 |
 | [`n2-news-reader-demo`](https://github.com/khantthuaung-kta/n2-news-reader-demo) | News reader demo | 2026-11-24 |
 
 <!-- AUTO-PROJECT-ACTIVITY:END -->
